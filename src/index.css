@@ -1,0 +1,20 @@
+@import "tailwindcss";
+
+html{
+    scroll-behavior: smooth;
+}
+.gradient-shadow-card {
+  position: relative;
+  z-index: 20;
+}
+.gradient-shadow-card::before {
+  content: '';
+  position: absolute;
+  inset: -4px; /* Slightly outside the card */
+  z-index: -1;
+  border-radius: 1rem;
+  padding: 0;
+  background: linear-gradient(135deg, #d946ef 0%, #06b6d4 100%);
+  filter: blur(4px); /* Subtle blur for glow */
+  opacity: 0.7;
+}
